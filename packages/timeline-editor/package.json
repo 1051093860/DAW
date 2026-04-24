@@ -1,0 +1,24 @@
+{
+  "name": "@daw/timeline-editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@daw/pixi-ui": "workspace:*",
+    "@daw/project-model": "workspace:*",
+    "@daw/store": "workspace:*",
+    "@daw/shared-types": "workspace:*",
+    "pixi.js": "^8.6.6",
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.2",
+    "typescript": "^5.7.2"
+  }
+}

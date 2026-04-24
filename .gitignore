@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+dist-electron/
+build/
+out/
+*.node
+
+# Rust / Cargo
+target/
+**/*.rs.bk
+
+# Turbo
+.turbo/
+.turbo-cache/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+*.tmp
+*.swp
+
+# Native binaries
+*.dll
+*.exe
+*.pdb
+*.exp
+*.lib
+
+# SF2 / large assets (track by Git LFS instead)
+sf2/
+Presets/
+vst/

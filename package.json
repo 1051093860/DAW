@@ -1,0 +1,24 @@
+{
+  "name": "daw-host",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DAW Host MVP1",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "build:engine": "cd native/audio-engine && cargo build --release && pnpm run build",
+    "build:legacy-bridge:x86": "cargo build --manifest-path native/legacy-plugin-host/Cargo.toml --release --target i686-pc-windows-msvc",
+    "build:legacy-bridge:x64": "cargo build --manifest-path native/legacy-plugin-host/Cargo.toml --release --target x86_64-pc-windows-msvc",
+    "clean": "turbo clean && rm -rf node_modules",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.1",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  }
+}
